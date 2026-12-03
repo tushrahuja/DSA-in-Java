@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/tushrahuja/DSA-in-Java/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/tushrahuja/DSA-in-Java/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/tushrahuja/DSA-in-Java/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/tushrahuja/DSA-in-Java/tree/master/0073-set-matrix-zeroes) |
 | [0118-pascals-triangle](https://github.com/tushrahuja/DSA-in-Java/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/tushrahuja/DSA-in-Java/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/tushrahuja/DSA-in-Java/tree/master/0152-maximum-product-subarray) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/tushrahuja/DSA-in-Java/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/tushrahuja/DSA-in-Java/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/tushrahuja/DSA-in-Java/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/tushrahuja/DSA-in-Java/tree/master/0242-valid-anagram) |
@@ -165,4 +167,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/tushrahuja/DSA-in-Java/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/tushrahuja/DSA-in-Java/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/tushrahuja/DSA-in-Java/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
