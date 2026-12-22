@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/tushrahuja/DSA-in-Java/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/tushrahuja/DSA-in-Java/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/tushrahuja/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tushrahuja/DSA-in-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -91,11 +92,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/tushrahuja/DSA-in-Java/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/tushrahuja/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tushrahuja/DSA-in-Java/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tushrahuja/DSA-in-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/tushrahuja/DSA-in-Java/tree/master/0169-majority-element) |
 | [0451-sort-characters-by-frequency](https://github.com/tushrahuja/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tushrahuja/DSA-in-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -132,10 +135,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/tushrahuja/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/tushrahuja/DSA-in-Java/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/tushrahuja/DSA-in-Java/tree/master/1903-largest-odd-number-in-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tushrahuja/DSA-in-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/tushrahuja/DSA-in-Java/tree/master/1903-largest-odd-number-in-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tushrahuja/DSA-in-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Trie
 |  |
 | ------- |
